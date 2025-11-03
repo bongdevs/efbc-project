@@ -1,0 +1,451 @@
+/* Event Form Modal Styles */
+
+.event-form-container {
+  padding: 0;
+}
+
+.event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.required-asterisk {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-left: 0.25rem;
+}
+
+.form-control:not([type="radio"]):not([type="checkbox"]) {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: var(--surface-color);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+  font-family: inherit;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  min-height: 2.5rem;
+}
+
+.form-control[type="text"],
+.form-control[type="email"],
+.form-control[type="tel"],
+.form-control[type="date"],
+.form-control[type="password"] {
+  background-image: none;
+  padding-right: 1rem;
+}
+
+.form-control select,
+select.form-control,
+select {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 1rem center !important;
+  background-size: 1rem !important;
+  padding-right: 2.5rem !important;
+  cursor: pointer !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+  background: var(--surface-color);
+}
+
+.form-control:hover:not(:focus):not(:disabled) {
+  border-color: var(--primary-color);
+  background: var(--surface-color);
+}
+
+.form-control::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+.form-control:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: var(--background-color);
+}
+
+.form-control.error {
+  border-color: #e74c3c;
+  background: rgba(231, 76, 60, 0.05);
+}
+
+.form-control.error:focus {
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.error-message::before {
+  content: "⚠️";
+  font-size: 0.75rem;
+}
+
+.date-preview {
+  background: rgba(52, 152, 219, 0.1);
+  border: 1px solid rgba(52, 152, 219, 0.2);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: var(--primary-color);
+  font-weight: 500;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.form-info {
+  background: var(--background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.info-value {
+  font-weight: 500;
+  color: var(--text-primary);
+  font-family: 'Courier New', monospace;
+  background: var(--surface-color);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+/* Modal Title Enhancements */
+.modal-title-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.modal-title-content h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.modal-subtitle {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+/* Modal Footer Enhancements */
+.modal-footer-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.btn-save {
+  position: relative;
+  min-width: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-save:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.btn-save:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Dark theme adjustments */
+.dark-theme .form-control {
+  background: var(--surface-color);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .form-control:focus {
+  background: var(--surface-color);
+}
+
+.dark-theme .form-control:hover:not(:focus):not(:disabled) {
+  background: var(--surface-color);
+}
+
+.dark-theme .form-info {
+  background: var(--background-color);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .info-value {
+  background: var(--surface-color);
+}
+
+.dark-theme .date-preview {
+  background: rgba(52, 152, 219, 0.15);
+  border-color: rgba(52, 152, 219, 0.3);
+}
+
+/* Light theme adjustments */
+.light-theme .form-control {
+  background: var(--surface-color);
+  border-color: #e1e5e9;
+}
+
+.light-theme .form-control:focus {
+  background: var(--surface-color);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.light-theme .form-control:hover:not(:focus):not(:disabled) {
+  background: var(--surface-color);
+  border-color: var(--primary-color);
+}
+
+.light-theme .form-info {
+  background: var(--background-color);
+  border-color: #e1e5e9;
+}
+
+.light-theme .info-value {
+  background: var(--surface-color);
+}
+
+.light-theme .date-preview {
+  background: rgba(52, 152, 219, 0.08);
+  border-color: rgba(52, 152, 219, 0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .modal-title-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .modal-title-content h2 {
+    font-size: 1.25rem;
+  }
+  
+  .modal-footer-actions {
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+  }
+  
+  .btn-save {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .form-control {
+    padding: 0.75rem;
+  }
+}
+
+/* Animation for form appearance */
+.event-form-container {
+  animation: slideInUp 0.3s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Focus management */
+.form-control:focus {
+  transform: scale(1.01);
+}
+
+/* Success state (for future use) */
+.form-control.success {
+  border-color: #27ae60;
+  background: rgba(39, 174, 96, 0.05);
+}
+
+.form-control.success:focus {
+  box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.1);
+}
+
+/* Activity Management */
+.activity-input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.activity-input-group .form-control {
+  flex: 1;
+}
+
+.btn-add-activity {
+  padding: 0.5rem 1rem;
+  white-space: nowrap;
+  min-width: 60px;
+}
+
+.activities-list {
+  margin-top: 1rem;
+}
+
+.activities-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.activities-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.activity-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--primary-color);
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.activity-remove {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 0;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.activity-remove:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.activity-remove:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Pricing tiers (stacked inputs like the screenshot) */
+.pricing-tiers {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* gap between each tier block */
+}
+
+.tier-row {
+  display: flex;
+  flex-direction: column; /* stack label, price, dates vertically */
+  gap: 0.5rem;           /* gap between fields inside a tier */
+}
+
+.tier-row .btn {
+  align-self: flex-start; /* keep the Remove button aligned to the left */
+  margin-top: 0.25rem;
+}
+
+.pricing-tiers > .btn {
+  width: fit-content;
+}

@@ -1,0 +1,127 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background-color);
+  padding: 1rem;
+}
+
+.login-card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 3rem;
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.login-card h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.login-card p {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.input-with-action { 
+  position: relative; 
+}
+
+.input-with-action .form-control { 
+  padding-right: 44px; 
+}
+
+.inline-action { 
+  background:transparent; border:none; color: var(--text-secondary); 
+  cursor:pointer; padding:0; 
+  display:flex; align-items:center; 
+  position:absolute; right:10px; top:50%; 
+  transform: translateY(-50%); height: 24px; width: 24px; 
+}
+
+.inline-action svg { 
+  width: 22px; 
+  height: 22px; 
+  opacity: 0.75; 
+}
+
+.inline-action:hover svg { opacity: 1; }
+
+.modal-backdrop { 
+  position:fixed; 
+  inset:0; 
+  background: rgba(0,0,0,0.5); 
+  display:flex; 
+  align-items:center; 
+  justify-content:center; 
+  z-index:1000; 
+}
+
+.modal-card { 
+  background: var(--surface-color); 
+  border:1px solid var(--border-color); 
+  border-radius: var(--border-radius); 
+  padding: 1rem; 
+  width: 420px; 
+  max-width: 90vw; 
+}
+
+.login-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.login-link {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.login-link p {
+  color: var(--text-secondary);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.login-link a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.login-link a:hover {
+  color: var(--primary-hover-color);
+  text-decoration: underline;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 400;
+  cursor: pointer;
+  font-size: 20 px;
+  font-family: inherit;
+  transition: color 0.2s;
+  padding: 0;
+}
+
+.link-button:hover {
+  color: var(--primary-hover-color);
+  text-decoration: underline;
+}
